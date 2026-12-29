@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko" data-variant="community"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>내 기록 한 장 — 종이에 적는 회원 기록 시트</title>
+<meta name="claude:search" content="환자 커뮤니티 회원이 종이에 손으로 치료 기록을 남기는 인쇄용 기록 시트와 쓰는 법입니다. 언제 적는지, A부터 F까지 여섯 칸 양식, 세 가상 인물의 예, 기록 소유 약속, AI 에이전트 기록 방법과 칸을 맞춘 표를 담았습니다. 인쇄하면 시트만 A4로 나오며, 크림과 갈색 톤의 브리핑 문서 모양입니다.">
+<meta name="description" content="히포크라테스의 친구들 회원이 종이에 적는 치료 기록 시트. 개인 AI 에이전트 기록 방법론과 같은 여섯 칸.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0e1530,#e9ecf6);--mute:light-dark(#4d5672,#a9b1c9);
+--band:light-dark(#0b1f4b,#0d1d45);--panel:light-dark(#f3f5fa,#0f1b3d);--line:light-dark(#d9deea,#22305a);
+--p:light-dark(#0f8a7e,#3cc6b6);--b:light-dark(#2f5fd0,#7fa2ff);--hot:light-dark(#d00f56,#ff5c98)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+.band{padding:clamp(30px,5vw,60px) max(5vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+header.band{background:var(--band);color:#fff;padding-bottom:28px}
+h1{font:800 clamp(28px,4.8vw,46px)/1.2 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 12px;letter-spacing:-.01em;text-wrap:balance}
+header p{margin:0;max-width:44em;color:var(--onband)}
+h2{font:800 clamp(24px,3.4vw,34px)/1.25 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 10px;text-wrap:balance}
+h3{font-size:20px;line-height:1.4;margin:30px 0 6px}
+p{margin:0 0 12px;max-width:44em}
+a{color:var(--b)}
+section+section{border-top:1px solid var(--line)}
+.term{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;margin:0 0 6px;font-size:16px;color:var(--mute)}
+.term .e{font-size:24px}.term b{font-size:20px;color:var(--ink)}
+.small{font-size:14.5px;color:var(--mute)}
+.lay{list-style:none;margin:18px 0 0;padding:0;max-width:900px}
+.lay li{display:grid;grid-template-columns:44px 13em minmax(0,1fr);gap:2px 12px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline}
+.lay .e{font-size:26px;line-height:1}
+.lay .n b{font-size:18px;margin-right:6px}
+.lay .x{color:var(--mute)}.lay .x b{color:var(--ink)}
+.key{border-left:4px solid var(--hot);background:var(--panel);border-radius:0 10px 10px 0;padding:13px 16px;margin:18px 0;max-width:46em}
+.key p{margin:0}.key p+p{margin-top:8px}
+.bars{display:grid;gap:11px;margin:16px 0 10px;max-width:760px}
+.bars .r{display:grid;grid-template-columns:13.5em minmax(0,1fr) 5.8em;gap:2px 12px;align-items:center;font-size:15px}
+.bars .t small{display:block;color:var(--mute);font-size:13.5px;line-height:1.4}
+.bars i{display:block;height:20px;border-radius:4px;background:var(--p)}
+.bars .v{font-weight:700;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bars .alt i{background:repeating-linear-gradient(135deg,var(--mute) 0 6px,transparent 6px 10px);border:1.5px solid var(--mute)}
+.bars .me i{background:var(--b)}
+.up{color:var(--p);font-weight:700}.down{color:var(--hot);font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;text-align:left;vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:500}
+.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin:16px 0 4px}
+.uses div{border-top:3px solid var(--p);padding-top:10px}
+.uses div.ask{border-color:var(--b)}.uses div.me{border-color:var(--hot)}
+.uses b{font-size:18px}.uses ul{margin:6px 0 10px;padding-left:18px;font-size:15.5px}.uses li{margin:4px 0}
+details{border-top:1px solid var(--line);max-width:760px}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;min-height:48px;padding:12px 30px 12px 0;font-weight:700;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:8px;font:800 22px/1.4 "Red Hat Display",sans-serif;color:var(--b)}
+details[open] summary::after{content:"\2212"}
+nav{border-block:1px solid var(--line);padding:clamp(24px,4vw,40px) max(5vw,16px)}
+.toc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 28px}
+.toc h3{font-size:15px;color:var(--mute);margin:10px 0 2px}.toc ul{list-style:none;margin:0;padding:0}
+.toc a{display:flex;gap:8px;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;border-top:1px solid var(--line);line-height:1.4;padding:6px 0}.toc a:hover{color:var(--b)}
+.toc a:focus-visible,summary:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.sn{font:800 1em/1.4 "Red Hat Display","Noto Sans KR",sans-serif;color:var(--p);font-variant-numeric:tabular-nums}.term .sn{font-size:24px}.toc .sn{flex:0 0 2.3em}
+.sum30{background:var(--panel)}.sum30 ul{margin:0;padding-left:1.4em;max-width:46em;font-size:17.5px}.sum30 li{margin:0 0 10px;padding-left:4px}
+section[id],h2[id],h3[id],article[id]{scroll-margin-top:12px}
+footer.band{background:var(--panel);font-size:15px}
+footer h2{font-size:22px}
+svg text{font-family:inherit}
+.t{fill:var(--ink)}.tm{fill:var(--mute)}.st{stroke:var(--ink);fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}.hd{fill:var(--bg);stroke:var(--ink);stroke-width:3.2}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 44px;align-items:center}
+.hero .lead{font-size:clamp(19px,2.4vw,24px);font-weight:700;line-height:1.45;color:#fff;margin-bottom:14px}
+.hero svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+.hero .st{stroke:#fff}.hero .hd{fill:var(--band);stroke:#fff}
+.hero .bot{fill:var(--band);stroke:var(--onband);stroke-width:2.6}.hero .eye{fill:var(--onband)}
+.big{display:flex;gap:16px;align-items:center;margin:14px 0}.big strong{flex:none;font:800 68px/1 "Red Hat Display","Noto Sans KR",sans-serif;white-space:nowrap;color:var(--p)}.big span{font-size:17px;line-height:1.5}
+.two-read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:14px 0 18px}
+.two-read>div{border:1.5px dashed var(--mute);border-radius:12px;padding:14px 16px}.two-read .near{border:2px solid var(--pat)}
+.two-read .e{font-size:26px;line-height:1.2;display:block}.two-read b{font-size:17.5px;line-height:1.45;display:block;margin:4px 0}.two-read p{margin:0;font-size:15px;color:var(--mute)}
+.two-read ul{margin:6px 0 0;padding-left:18px;font-size:15px;color:var(--mute)}
+.loop{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 34px;max-width:960px}
+.loop li{background:var(--panel);border-radius:12px;padding:13px 15px;position:relative;font-size:15.5px;line-height:1.5}.loop .e{font-size:24px;display:block;line-height:1.3}
+.loop li+li::before{content:"";position:absolute;left:-23px;top:50%;width:9px;height:9px;border:solid var(--mute);border-width:3px 3px 0 0;transform:translateY(-50%) rotate(45deg)}
+.loop .last{background:var(--band);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{display:inline-block;border:1.5px solid var(--line);border-radius:99px;font-size:14px;font-weight:700;line-height:1.4;padding:3px 11px;background:var(--bg)}
+.chip.on{background:var(--pat);border-color:var(--pat);color:light-dark(#fff,#040d26)}
+.dl{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:8px 14px;margin:14px 0 0;font-size:15.5px;max-width:900px}.dl dt{color:var(--mute);font-weight:700}.dl dd{margin:0}
+.src{margin:14px 0 0}.src h3{margin:22px 0 4px;font-size:17.5px}
+.src ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;font-size:15px}
+.src li{border-top:1px solid var(--line);padding:8px 0;line-height:1.45}.src li a{overflow-wrap:anywhere}
+.src li small{display:block;color:var(--mute);font-size:13.5px}
+/* 템플릿 추가분 */
+:root{--onband:#cfd8f0;--deep:#0b1f4b;--den:light-dark(#d00f56,#e8447f);--pat:light-dark(#2f5fd0,#5b82ec)}
+:root[data-variant="community"]{--bg:light-dark(#fdf8f1,#1a120d);--ink:light-dark(#2b1c13,#f3e9df);--mute:light-dark(#6b5546,#c2ad9c);--band:light-dark(#7a3b21,#4a2414);--panel:light-dark(#f6ecdf,#271b13);--line:light-dark(#e6d6c3,#463426);--p:light-dark(#4d7c4d,#8fc48f);--b:light-dark(#b3541e,#f0a070);--hot:light-dark(#c2183f,#ff6b8a);--onband:#f7e3d6;--deep:#7a3b21;--den:light-dark(#c2183f,#ff6b8a);--pat:light-dark(#b3541e,#f0a070);--rest:light-dark(#e6d6c3,#574232)}
+.ai{border-left:4px solid var(--hot);padding:4px 0 4px 16px;margin:18px 0;max-width:46em}
+.ai p:last-child{margin-bottom:0}
+.ai>b:first-child{display:inline-block;background:var(--hot);color:light-dark(#fff,#1d0410);font-size:14px;line-height:1.4;border-radius:6px;padding:3px 10px;margin-bottom:6px}
+.flow{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0 32px;margin:20px 0 8px;padding:0;max-width:1000px}
+.flow li{position:relative;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.5;color:var(--mute);background:var(--bg)}
+.flow b{display:block;color:var(--ink);font-size:16.5px;line-height:1.4}
+.flow li+li::before{content:"";position:absolute;left:-23px;top:50%;width:9px;height:9px;border:solid var(--mute);border-width:3px 3px 0 0;transform:translateY(-50%) rotate(45deg)}
+.flow .off{border-style:dashed;border-color:var(--mute)}.flow .hit{border:2px solid var(--p)}.flow .warn{border:2px solid var(--hot)}
+.flow .who{display:inline-block;font-size:12.5px;font-weight:700;border-radius:6px;padding:0 7px;margin-bottom:4px;background:var(--panel);color:var(--mute)}
+.flow .hum .who{background:var(--pat);color:light-dark(#fff,#040d26)}
+
+@media(max-width:760px){
+.two,.uses,.toc,.hero{grid-template-columns:minmax(0,1fr)}
+.lay li{grid-template-columns:38px minmax(0,1fr)}.lay .x{grid-column:2}
+.bars .r{grid-template-columns:minmax(0,1fr) auto}.bars .t{grid-column:1}.bars .v{grid-column:2;grid-row:1}.bars .g{grid-column:1/-1}
+.bars .t small{display:inline;margin-left:6px}
+.loop{grid-template-columns:minmax(0,1fr);gap:26px}.loop li{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:start}.loop li+li::before{left:26px;top:-19px;transform:rotate(135deg)}
+.flow{grid-auto-flow:row;gap:28px}.flow li+li::before{left:50%;top:-20px;transform:translateX(-50%) rotate(135deg)}
+.dl{grid-template-columns:minmax(0,1fr);gap:0}.dl dd{margin:0 0 10px}.dl dt{font-size:14px}
+.src ul{grid-template-columns:minmax(0,1fr)}
+.big strong{font-size:54px}
+}
+@media(max-width:520px){.two-read{grid-template-columns:minmax(0,1fr)}}
+
+/* 이 글에만 쓰는 부품 · 에이전트 기록 방법론 (2026-12-30) */
+::selection{background:color-mix(in srgb,var(--b) 30%,transparent)}
+header.band{background:var(--band);color:var(--onband)}
+:root[data-variant="community"] header.band{background:radial-gradient(circle at 88% 10%,rgb(255 214 165/.40) 0 150px,transparent 151px),linear-gradient(135deg,#7a3b21 0%,#7a3b21 58%,#8a4a2b 125%)}
+.hero h1{color:#fff}
+.meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.meta span{background:color-mix(in srgb,#fff 12%,transparent);border-radius:99px;padding:4px 11px;font-size:14px;color:#fff}
+.hero .bt{fill:#fff}.hero .bm{fill:var(--onband)}
+.def{font-size:19px;font-weight:700;line-height:1.55;max-width:44em}
+.panel{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:15px 18px;margin:18px 0;max-width:46em}
+.panel p:last-child{margin-bottom:0}.panel.warn{border:2px solid var(--hot);background:var(--bg)}
+.panel.warn>b:first-child{color:var(--hot)}
+/* 비교 표 */
+.vs{max-width:860px}.vs th{color:var(--ink);font-weight:700;font-size:15px}.vs td:first-child{color:var(--mute);width:9em}
+.vs td:nth-child(3){font-weight:700}.vs thead th:nth-child(3){color:var(--p)}
+.tw{overflow-x:auto}
+/* 대화 예시 */
+.chat{max-width:600px;margin:18px 0;display:grid;gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--bg)}
+.chat .m{max-width:86%;padding:10px 14px;border-radius:16px;font-size:15.5px;line-height:1.55}
+.chat .a{background:var(--panel);border-bottom-left-radius:4px}
+.chat .u{justify-self:end;background:var(--pat);color:#fff;border-bottom-right-radius:4px}
+.chat .who{display:block;font-size:12.5px;font-weight:700;color:var(--mute);margin-bottom:2px}.chat .u .who{color:rgb(255 255 255/.88)}
+.chat .rows{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;margin:6px 0 4px;font-size:14.5px}
+.chat .rows dt{color:var(--mute)}.chat .rows dd{margin:0;font-weight:700}
+.chat figcaption{font-size:13.5px;color:var(--mute);text-align:center;margin:0}
+/* 입력 네 가지 */
+.ins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin:16px 0}
+.ins div{border-top:3px solid var(--b);padding-top:10px}.ins div:last-child{border-color:var(--p)}
+.ins b{font-size:18px;display:block}.ins p{font-size:15px;margin:4px 0 0;color:var(--mute)}
+/* 칸별 역할 표 */
+.cols td:first-child{white-space:nowrap;font-weight:800}.cols td:first-child span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--p);color:#fff;font:800 15px/1 "Red Hat Display",sans-serif;margin-right:8px}
+.cols tr.h td:first-child span{background:var(--hot)}.cols tr.bb td:first-child span{background:var(--b)}
+.cols td:last-child{color:var(--mute)}
+/* 지시문 */
+.recipe{max-width:760px;margin:18px 0;border:2px solid var(--pat);border-radius:14px;background:var(--bg);overflow:hidden}
+.recipe .top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+.recipe .top b{font-size:16.5px}
+.recipe button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:8px 18px;border-radius:99px;border:0;background:var(--pat);color:#fff;cursor:pointer}
+.recipe button:hover{filter:brightness(1.08)}
+.recipe ol{margin:0;padding:14px 18px 16px 2.4em;font-size:15.5px;line-height:1.6}.recipe li{margin:0 0 7px;padding-left:4px}
+.recipe .k{color:var(--b);font-weight:700}
+.copied{font-size:14px;color:var(--p);font-weight:700;min-height:1.4em;margin:0}
+/* 실수 표 */
+.err td:first-child{font-weight:700;width:12em}
+/* 세 층 그림 */
+.fig{margin:20px 0 22px;max-width:820px}.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{font-size:14.5px;color:var(--mute);margin-top:6px;max-width:46em}
+/* 세 회원 */
+.ppl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin:18px 0}
+.ppl>div{border-top:3px solid var(--p);padding-top:12px}.ppl>div:nth-child(2){border-color:var(--b)}.ppl>div:nth-child(3){border-color:var(--hot)}
+.ppl h3{margin:0 0 2px;font-size:19px}.ppl .s{font-size:14.5px;color:var(--mute);margin:0 0 10px}
+.ppl ol{margin:0;padding-left:1.3em;font-size:15.5px}.ppl li{margin:0 0 8px}
+.ppl .tool{font-size:14px;color:var(--mute);margin:10px 0 0}
+/* 지킬 것 */
+.rules{padding-left:1.4em;margin:18px 0;max-width:46em}.rules li{margin:0 0 14px;padding-left:4px}.rules li>b{font-size:18px}.rules p{margin:3px 0 0}
+.ans dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:9px 12px;margin:0;padding-bottom:14px}.ans dt{font-weight:700}.ans dd{margin:0}
+footer li{margin:6px 0}
+@media(max-width:760px){
+.ins{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 18px}
+.ppl{grid-template-columns:minmax(0,1fr);gap:26px}
+.chat .m{max-width:94%}
+.ans dl{grid-template-columns:minmax(0,1fr);gap:0}.ans dd{margin:0 0 12px}
+.vs td:first-child{width:6.5em}
+table.co,table.co tbody,table.co tr,table.co td{display:block}table.co thead{display:none}
+table.co tr{border-bottom:1px solid var(--line);padding:10px 0}table.co td{border:0;padding:1px 0}
+table.co td[data-l]::before{content:attr(data-l) " · ";color:var(--mute);font-size:13.5px;font-weight:400}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{nav,.recipe button{display:none}body{background:#fff}}
+
+.lay.ne li{grid-template-columns:12em minmax(0,1fr)}
+.recipe button:active{transform:scale(.96)}.recipe button{transition:transform .12s ease-out,filter .12s ease-out}
+@media(max-width:760px){.lay.ne li{grid-template-columns:minmax(0,1fr)}.lay.ne .x{grid-column:1}}
+
+/* 종이 기록 시트 완성본 (2026-12-30) */
+.sheet{margin:18px 0 0;max-width:1000px}
+.sh{display:flex;gap:14px;align-items:center;margin:34px 0 8px}
+.sh h3{margin:0}.sh p{margin:0}
+.tag{flex:none;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--p);color:#fff;font:800 22px/1 "Red Hat Display",sans-serif}
+.tag.b{background:var(--b)}.tag.hot{background:var(--hot)}
+table.form{border:1.5px solid var(--ink);background:#fff;font-size:15px;color:#2b1c13}
+table.form th,table.form td{border:1px solid #9c8f82;padding:10px 12px}
+table.form tbody th{width:12.5em;color:#2b1c13;font-weight:700;font-size:15px;background:#f6ecdf}
+table.form td{color:#51493f}
+table.grid thead th{background:#f6ecdf;color:#2b1c13;font-weight:700;font-size:14px}
+table.grid thead small{display:block;font-weight:400;font-size:12.5px;color:#51493f}
+table.grid tbody td{height:46px;font-size:13.5px}
+table.grid{min-width:760px}
+.wk td{min-width:3.4em}
+.pick{white-space:nowrap}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;margin:18px 0;max-width:980px}
+.how h3{margin:0 0 6px;font-size:18.5px}.how ul{margin:0;padding-left:1.2em;font-size:15.5px}.how li{margin:0 0 6px}
+.map{max-width:860px}.map td:first-child{font-weight:800;white-space:nowrap}.map td:first-child span{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--p);color:#fff;font:800 14px/1 "Red Hat Display",sans-serif;margin-right:8px}
+.map tr.h td:first-child span{background:var(--hot)}.map tr.bb td:first-child span{background:var(--b)}
+.printnote{font-size:14.5px;color:var(--mute);margin:8px 0 0}
+.pg{break-before:page}
+@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
+@media print{
+ @page{size:A4;margin:12mm}
+ header.band,nav,.sum30,section.band:not(#c3),footer,.noprint{display:none!important}
+ body,:root[data-variant="community"] body{background:#fff}
+ section.band{padding:0;border:0}
+ #c3>.in>.term,#c3>.in>h2,#c3>.in>.def,#c3 .printnote{display:none}
+ .sheet{max-width:none;margin:0}.tw{overflow:visible}table.grid{min-width:0}
+ .sh{break-after:avoid;margin-top:14px}table{break-inside:auto}tr{break-inside:avoid}
+ .tag{border:2px solid #000;color:#000;background:#fff!important}
+ .panel.warn{border:2px solid #000}
+}
+
+/* 가독성 고정 (2026-12-30): community 변형은 원본 템플릿처럼 밝은 화면으로 고정 */
+:root[data-variant="community"],:root[data-variant="community"][data-theme=dark]{color-scheme:light;--bg:#fdf8f1;--ink:#2b1c13;--mute:#51493f;--band:#7a3b21;--panel:#f6ecdf;--line:#c3b8ac;--p:#4d7c4d;--b:#b3541e;--hot:#c2183f;--den:#c2183f;--pat:#a34a17;--onband:#f7e3d6}
+:root[data-variant="community"] body{background:#fdf8f1;color:#2b1c13}
+body{font-size:17px}.small,.mini{font-size:15px}
+.chat .m{font-size:16.5px;line-height:1.6}.chat .u{background:#a34a17;color:#fff}.chat .u .who{color:#fff}
+.chat .a{background:#f6ecdf;color:#2b1c13}.chat .who{font-size:13.5px;color:#51493f}
+.chat .rows{font-size:16px}.chat .rows dt{color:#51493f}
+.chat figcaption{font-size:14.5px;color:#51493f}
+</style></head><body>
+<header class="band"><div class="in"><div class="hero"><div>
+<h1>내 기록 한 장 — 종이에 적는 회원 기록 시트</h1>
+<p class="lead">손으로 적는 기록이 편한 회원을 위한 인쇄용 시트와 쓰는 법입니다. 볼펜 하나와 파일철 하나면 오늘 시작할 수 있습니다.</p>
+<p>칸과 기준은 <a href="agent-record-method.html" style="color:#fff">「말하면 남는 내 치료 기록」</a>(개인 AI 에이전트 기록 방법론)과 똑같은 여섯 칸입니다. 종이로 적든 에이전트에게 말하든, 기록은 같은 자리에 모입니다.</p>
+<div class="meta"><span>글 꿈많은사람2</span><span>2026년 12월 30일</span><span><a href="index.html" style="color:#fff">기록 방법 첫 화면</a></span></div></div>
+<svg viewBox="0 0 560 440" role="img" aria-label="클립보드에 끼운 기록 시트에 A부터 F까지 여섯 칸이 있고 옆에 볼펜이 놓인 그림">
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="120" y="40" width="300" height="370" rx="22" style="stroke:#fff;stroke-width:3.4;fill:color-mix(in srgb,#fff 10%,transparent)"/>
+<rect x="215" y="24" width="110" height="40" rx="12" style="stroke:#fff;stroke-width:3.4;fill:#7a3b21"/>
+<rect x="150" y="84" width="240" height="300" rx="10" style="fill:#fff7ee;stroke:#fff7ee"/>
+<g style="stroke:#c3b8ac;stroke-width:2"><path d="M222 140 H370 M222 188 H370 M222 236 H370 M222 284 H370 M222 332 H370 M222 360 H340"/></g>
+<path d="M440 120 L486 74 L506 94 L460 140 Z M440 120 L432 148 L460 140" style="stroke:#fff;stroke-width:3.2"/>
+</g>
+<g font-weight="800" font-size="18" text-anchor="middle">
+<circle cx="190" cy="126" r="16" style="fill:#4d7c4d"/><circle cx="190" cy="174" r="16" style="fill:#b3541e"/><circle cx="190" cy="222" r="16" style="fill:#4d7c4d"/><circle cx="190" cy="270" r="16" style="fill:#c2183f"/><circle cx="190" cy="318" r="16" style="fill:#4d7c4d"/>
+<text x="190" y="132" fill="#fff">A</text><text x="190" y="180" fill="#fff">B</text><text x="190" y="228" fill="#fff">C</text><text x="190" y="276" fill="#fff">E</text><text x="190" y="324" fill="#fff">F</text>
+</g>
+<g font-size="15" font-weight="700" fill="#2b1c13"><text x="222" y="131">출발점</text><text x="222" y="179">약 · 보충제</text><text x="222" y="227">매주 체크인 · D 검사</text><text x="222" y="275">불편한 점</text><text x="222" y="323">큰 일</text></g>
+<text x="280" y="434" text-anchor="middle" font-size="15" class="bm">같은 여섯 칸, 손으로 적는 길</text>
+</svg></div></div></header>
+
+<section class="band sum30"><div class="in"><p class="term"><span class="e">⏱️</span><b>30초 요약</b></p><ul>
+<li>기록은 네 번의 순간에 남깁니다. 시작할 때 한 번, 매주 5분, 검사 결과가 나올 때, 불편한 일이 생길 때.</li>
+<li>시트는 여섯 칸(A~F)입니다. 에이전트로 기록하는 회원과 칸 이름도, 숫자 기준도 같습니다.</li>
+<li>인쇄해서 파일철에 끼우고, 검사지 원본도 같은 파일철에 모읍니다. 원본은 회원 것입니다.</li>
+<li>나눌 때는 고른 장만, 이름과 번호를 가린 사본으로 나눕니다. 가족이나 에이전트가 옮겨 적어 줄 수도 있습니다.</li>
+<li>이 시트는 치료 권고가 아닙니다. 위급한 증상은 기록보다 병원이 먼저입니다.</li></ul></div></section>
+
+<nav><div class="in"><p class="term"><span class="e">📑</span><b>목차</b></p><div class="toc">
+<div><ul><li><a href="#c1"><span class="sn">1</span>언제 적나</a></li><li><a href="#c2"><span class="sn">2</span>쓰는 법</a></li></ul></div>
+<div><ul><li><a href="#c3"><span class="sn">3</span>기록 시트 여섯 칸</a></li><li><a href="#c4"><span class="sn">4</span>세 회원은 이렇게</a></li></ul></div>
+<div><ul><li><a href="#c5"><span class="sn">5</span>기록은 내 것</a></li><li><a href="#c6"><span class="sn">6</span>에이전트 기록과 함께</a></li></ul></div>
+</div></div></nav>
+
+<section class="band" id="c1"><div class="in">
+<p class="term"><span class="sn">1</span><b>시점</b></p>
+<h2>언제 적나 — 네 번의 순간</h2>
+<p class="def">매일 적으라고 하면 오래가지 못합니다. 정해진 때는 처음과 매주 두 번뿐이고, 나머지는 일이 생길 때만 적습니다.</p>
+<figure class="fig"><svg viewBox="0 0 880 250" role="img" aria-label="시작, 매주, 검사, 생길 때 네 시점을 보여주는 타임라인">
+<g stroke-linecap="round" stroke-linejoin="round">
+<line x1="60" y1="120" x2="840" y2="120" style="stroke:var(--line);stroke-width:6"/>
+<circle cx="90" cy="120" r="26" style="fill:var(--p)"/><text x="90" y="128" text-anchor="middle" font-size="20" font-weight="800" style="fill:#fff">A</text>
+<text x="90" y="182" text-anchor="middle" font-size="17" font-weight="800" class="t">시작 전 한 번</text>
+<text x="90" y="206" text-anchor="middle" font-size="14" class="tm">출발점 만들기</text>
+<g style="fill:var(--p)"><circle cx="220" cy="120" r="12"/><circle cx="330" cy="120" r="12"/><circle cx="440" cy="120" r="12"/><circle cx="550" cy="120" r="12"/><circle cx="660" cy="120" r="12"/><circle cx="770" cy="120" r="12"/></g>
+<text x="495" y="182" text-anchor="middle" font-size="17" font-weight="800" class="t">C 매주 5분 체크인</text>
+<text x="495" y="206" text-anchor="middle" font-size="14" class="tm">같은 요일, 같은 질문</text>
+<rect x="355" y="40" width="70" height="40" rx="8" style="fill:var(--panel);stroke:var(--p);stroke-width:3"/><text x="390" y="66" text-anchor="middle" font-size="16" font-weight="800" class="t">D 검사</text>
+<line x1="390" y1="80" x2="390" y2="108" style="stroke:var(--p);stroke-width:3"/>
+<rect x="685" y="40" width="70" height="40" rx="8" style="fill:var(--panel);stroke:var(--p);stroke-width:3"/><text x="720" y="66" text-anchor="middle" font-size="16" font-weight="800" class="t">D 검사</text>
+<line x1="720" y1="80" x2="720" y2="108" style="stroke:var(--p);stroke-width:3"/>
+<path d="M560 44 l14 26 h-28 z" style="fill:var(--hot)"/><text x="600" y="66" font-size="16" font-weight="800" style="fill:var(--hot)">E 불편한 점</text>
+<line x1="560" y1="74" x2="560" y2="108" style="stroke:var(--hot);stroke-width:3"/>
+<text x="250" y="66" text-anchor="middle" font-size="16" font-weight="800" class="t">B 약 시작·중단</text>
+<line x1="250" y1="74" x2="250" y2="108" style="stroke:var(--b);stroke-width:3"/>
+</g></svg><figcaption>A는 한 번, C는 매주, B·D·E·F는 일이 생길 때마다. 글자는 아래 시트의 칸 이름과 같습니다.</figcaption></figure>
+<ul class="lay ne">
+<li><span class="n"><b>시작 전 한 번</b> 10~20분</span><span class="x">나와 병의 지금 모습. 나중에 "좋아졌다, 나빠졌다"를 말하려면 <b>비교할 출발점</b>이 있어야 합니다.</span></li>
+<li><span class="n"><b>매주 한 번</b> 5분</span><span class="x">요일을 정해 같은 질문에 답합니다. 좋은 주도, 별일 없는 주도 적습니다. <b>빈 주가 없는 것</b>이 가장 중요합니다.</span></li>
+<li><span class="n"><b>검사 결과가 나올 때</b> 5분</span><span class="x">숫자는 결과지 그대로 단위까지, 원본은 파일철에. 해석은 주치의 설명을 한 줄로 옮깁니다.</span></li>
+<li><span class="n"><b>무언가 생길 때</b> 2분</span><span class="x">약을 시작하거나 멈출 때, 불편한 증상이 생길 때, 입원이나 치료 변경이 있을 때.</span></li></ul>
+</div></section>
+
+<section class="band" id="c2"><div class="in">
+<p class="term"><span class="sn">2</span><b>쓰는 법</b></p>
+<h2>쓰는 법 — 준비부터 보관까지</h2>
+<div class="how">
+<div><h3>준비하기</h3><ul>
+<li>아래 시트를 인쇄합니다. 브라우저의 인쇄 메뉴를 쓰면 시트 부분만 A4로 나옵니다.</li>
+<li>C칸(매주)은 한 장에 12주입니다. 석 달마다 한 장씩 더 뽑습니다.</li>
+<li>두꺼운 파일철 하나에 시트와 검사지 원본을 함께 모읍니다.</li>
+<li>글씨가 작으면 인쇄 배율을 120~140%로 키웁니다.</li></ul></div>
+<div><h3>첫날</h3><ul>
+<li>A칸을 채웁니다. 모르는 칸은 비워 두고, 아는 날 채웁니다.</li>
+<li>지금 먹고 있는 것을 B칸에 모두 적습니다. 처방약, 용도변경 약, 영양제, 한약까지.</li>
+<li>매주 적을 요일을 정해 달력이나 냉장고에 붙여 둡니다.</li></ul></div>
+<div><h3>매주와 그때그때</h3><ul>
+<li>정한 요일에 C칸 한 줄을 채웁니다. 숫자 하나씩이면 충분합니다.</li>
+<li>검사 결과가 나오면 D칸에 숫자를 옮기고, 결과지 원본에 날짜를 써서 파일철에 넣습니다.</li>
+<li>불편한 일은 생긴 날 E칸에, 큰 일은 F칸에 적습니다.</li></ul></div>
+<div><h3>보관하고 나누기</h3><ul>
+<li>원본 종이는 버리지 않습니다. 한 달에 한 번 휴대폰으로 찍어 두면 잃어버려도 남습니다.</li>
+<li>진료 갈 때 파일철을 가져가 주치의와 함께 봅니다.</li>
+<li>나눌 때는 나눌 장만 고르고, 이름과 번호를 가린 사본으로 나눕니다(5장).</li></ul></div>
+</div>
+<div class="panel"><p><b>숫자 기준은 모두 같습니다.</b> 컨디션, 기운, 식사, 잠은 0~10이고 10이 가장 좋음. 통증은 0~10이고 10이 가장 심함. 이 기준이 같아야 여러 회원의 기록을 나란히 놓을 수 있습니다.</p></div>
+</div></section>
+
+<section class="band" id="c3"><div class="in">
+<p class="term"><span class="sn">3</span><b>시트</b></p>
+<h2>기록 시트 — 여섯 칸</h2>
+<p class="def">별표(★)는 꼭 적을 칸, 나머지는 아는 만큼만 적는 칸입니다.</p>
+<p class="printnote">인쇄하면 이 시트 부분만 나옵니다. 화면에서는 표가 넓으면 옆으로 밀어 볼 수 있습니다.</p>
+<div class="sheet">
+<div class="sh"><span class="tag">A</span><div><h3>A 출발점 — 처음 한 번</h3><p class="small">시작 전, 또는 이 시트를 처음 쓰는 날 · 적은 날 ______</p></div></div>
+<table class="form"><tbody>
+<tr><th>★ 적는 사람</th><td>□ 본인 &nbsp; □ 보호자 (환자와의 관계: ______ )</td></tr>
+<tr><th>★ 내 기록 번호</th><td>이름 대신 쓸 번호 (예: 히포-0000) ______</td></tr>
+<tr><th>★ 진단</th><td>암 종류 ______ &nbsp; 병기·전이 여부 ______ &nbsp; 진단 시기 (연·월) ______</td></tr>
+<tr><th>★ 지금까지 받은 치료</th><td>수술 / 항암 / 방사선 / 표적·면역치료 / 기타 · 각각 대략 언제부터 언제까지<br><br></td></tr>
+<tr><th>★ 지금 받는 병원 치료</th><td>□ 있음 (무엇 ______ ) &nbsp; □ 없음 &nbsp; □ 쉬는 중</td></tr>
+<tr><th>★ 하루 활동 정도</th><td>□ 아프기 전과 같음 □ 힘든 일만 어려움 □ 집안일은 함 □ 낮에 절반 이상 누워 있음 □ 거의 누워 있음</td></tr>
+<tr><th>키 · 몸무게</th><td>____ cm · ____ kg (잰 날 ______ )</td></tr>
+<tr><th>다른 병 · 원래 먹던 약</th><td>고혈압, 당뇨 같은 병과 그 약 이름<br><br></td></tr>
+<tr><th>최근 검사 원본</th><td>가장 최근 혈액검사 날짜 ______ &nbsp; 영상검사 날짜 ______ &nbsp; 원본 위치 ______</td></tr>
+<tr><th>주치의에게 알림</th><td>□ 이 기록과 먹고 있는 것을 주치의에게 말했다 (날짜 ______ )</td></tr>
+</tbody></table>
+
+<div class="sh pg"><span class="tag b">B</span><div><h3>B 약 · 보충제 — 시작하고 멈출 때마다</h3><p class="small">처방약, 용도변경 약, 영양제, 한약까지 모두. 한 줄에 하나씩.</p></div></div>
+<div class="tw"><table class="form grid"><thead><tr><th>★ 이름</th><th>★ 시작한 날</th><th>★ 멈춘 날</th><th>멈춘 이유</th><th>먹는 방법<small>처방전·라벨 그대로 옮겨 적기</small></th><th>구한 곳</th><th>주치의 앎</th></tr></thead>
+<tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>□</td></tr></tbody></table></div>
+<p class="mini">이 시트는 무엇을 얼마나 먹으라는 안내를 하지 않습니다. 실제로 먹는 그대로를 처방전이나 라벨에서 옮겨 적는 칸입니다.</p>
+
+<div class="sh pg"><span class="tag">C</span><div><h3>C 매주 체크인 — 같은 요일, 5분</h3><p class="small">컨디션·기운·식사·잠은 0~10 (10이 가장 좋음) · 통증은 0~10 (10이 가장 심함) · 시작한 주 ______</p></div></div>
+<div class="tw"><table class="form grid wk"><thead><tr><th>★ 날짜</th><th>★ 컨디션</th><th>★ 기운</th><th>★ 식사</th><th>★ 잠</th><th>★ 통증</th><th>몸무게</th><th>빠뜨린 약·날</th><th>한 줄 메모</th></tr></thead>
+<tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+
+<div class="sh pg"><span class="tag">D</span><div><h3>D 검사 · 영상 — 결과가 나올 때마다</h3><p class="small">숫자는 결과지에 적힌 그대로, 단위와 참고 범위까지.</p></div></div>
+<div class="tw"><table class="form grid"><thead><tr><th>★ 검사 날짜</th><th>★ 종류<small>혈액·종양표지자·CT·MRI·PET·기타</small></th><th>★ 검사 이름 · 숫자 · 단위</th><th>참고 범위</th><th>주치의 설명 한 줄</th><th>★ 원본 위치</th></tr></thead>
+<tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+
+<div class="sh"><span class="tag hot">E</span><div><h3>E 불편한 점 — 생길 때마다</h3><p class="small">약 때문인지 확실하지 않아도 적습니다.</p></div></div>
+<div class="tw"><table class="form grid"><thead><tr><th>★ 시작한 날</th><th>★ 무엇이</th><th>★ 얼마나</th><th>의심 가는 것</th><th>어떻게 했나</th><th>끝난 날</th></tr></thead>
+<tbody><tr><td></td><td></td><td class="pick">□ 가벼움<br>□ 일상에 지장<br>□ 병원에 감</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td class="pick">□ 가벼움<br>□ 일상에 지장<br>□ 병원에 감</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td class="pick">□ 가벼움<br>□ 일상에 지장<br>□ 병원에 감</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td class="pick">□ 가벼움<br>□ 일상에 지장<br>□ 병원에 감</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td class="pick">□ 가벼움<br>□ 일상에 지장<br>□ 병원에 감</td><td></td><td></td><td></td></tr></tbody></table></div>
+<div class="panel warn"><b>기록보다 먼저 병원.</b><p>숨이 차거나, 피를 토하거나, 열이 높거나, 통증이 심하거나, 정신이 흐려지면 기록은 나중에 하고 바로 병원이나 119에 연락합니다.</p></div>
+
+<div class="sh"><span class="tag">F</span><div><h3>F 큰 일 — 생길 때마다</h3><p class="small">입원, 응급실, 수술, 병원 치료가 바뀌거나 멈춘 일</p></div></div>
+<table class="form"><tbody><tr><th>★ 날짜 · 무슨 일</th><td></td></tr><tr><th>★ 날짜 · 무슨 일</th><td></td></tr><tr><th>★ 날짜 · 무슨 일</th><td></td></tr><tr><th>★ 날짜 · 무슨 일</th><td></td></tr></tbody></table>
+<p class="mini">히포크라테스의 친구들 회원 기록 시트 · 에이전트 기록 방법론 지시문 v0.1과 같은 칸 · 치료 권고가 아닙니다.</p>
+</div>
+</div></section>
+
+<section class="band" id="c4"><div class="in">
+<p class="term"><span class="sn">4</span><b>예시</b></p>
+<h2>세 회원은 이렇게 적습니다</h2>
+<p>앞선 글들의 가상 인물 세 사람으로 그려 봤습니다. 실제 회원의 이야기가 아닙니다. 칸은 같고, 적는 방법만 다릅니다.</p>
+<div class="ppl">
+<div><h3>🌿 박명순 씨</h3><p class="s">76세 · 남편이 암 진단을 받은 보호자</p><ol>
+<li>큰 글씨로 인쇄한 시트를 파일철에 끼워 냉장고 옆에 둡니다.</li>
+<li>일요일 저녁마다 볼펜으로 C칸 한 줄을 채웁니다.</li>
+<li>한 달에 한 번 자녀가 시트를 사진으로 찍어 두고, 원하면 자녀의 에이전트로 옮겨 줍니다.</li></ol></div>
+<div><h3>🔥 설숙자 씨</h3><p class="s">50세 · 본인이 암 진단을 받은 분</p><ol>
+<li>C칸은 에이전트에게 말로 하고, 검사지와 B칸은 종이 파일철로 챙깁니다.</li>
+<li>진료 갈 때는 파일철을 가져가 주치의와 함께 봅니다.</li>
+<li>같은 칸이라 종이와 에이전트 기록이 섞여도 이어집니다.</li></ol></div>
+<div><h3>🔬 최연옥 씨</h3><p class="s">50세 · 치과의사, 남편을 돌보는 보호자</p><ol>
+<li>진료실 대기 중에는 종이에 빠르게 적습니다.</li>
+<li>집에 와서 칸 이름이 같은 스프레드시트 기록장으로 옮깁니다.</li>
+<li>원본 종이와 결과지는 날짜 순으로 파일철에 남깁니다.</li></ol></div>
+</div>
+</div></section>
+
+<section class="band" id="c5"><div class="in">
+<p class="term"><span class="sn">5</span><b>소유</b></p>
+<h2>기록은 내 것 — 다섯 가지 약속</h2>
+<p class="def">온새미로의 뜻 그대로, 기록의 주인은 회원입니다. 종이로 적든 에이전트로 적든 약속은 같습니다.</p>
+<ol class="rules">
+<li><b>원본은 회원 손에 있습니다.</b><p>시트와 검사지 원본은 회원의 파일철에 남고, 누구도 가져가지 않습니다.</p></li>
+<li><b>나눌 때는 이름 대신 기록 번호를 씁니다.</b><p>사본에서 이름, 주민등록번호, 병원 등록번호, 연락처, 주소, 얼굴, 다니는 병원 이름을 지웁니다. 검사지 사진은 위쪽 환자 정보 칸과 바코드를 가리고 나눕니다.</p></li>
+<li><b>무엇을 나눌지 회원이 고릅니다.</b><p>A부터 F까지 장마다 나눌지 정합니다. 매주 체크인만 나누는 것도 됩니다.</p></li>
+<li><b>언제든 빼 달라고 할 수 있습니다.</b><p>나눈 기록을 다시 빼 달라고 하면 빼고, 뺐다고 알려 줍니다.</p></li>
+<li><b>카페 게시판에는 원본을 올리지 않습니다.</b><p>게시판 글은 누구나 볼 수 있습니다. 기록은 따로 정한 공동 기록함으로만 나눕니다. 공동 기록함을 어디에 둘지는 아직 정하는 중입니다.</p></li></ol>
+</div></section>
+
+<section class="band" id="c6"><div class="in">
+<p class="term"><span class="sn">6</span><b>함께</b></p>
+<h2>에이전트 기록과 함께 — 같은 칸이라 서로 이어집니다</h2>
+<p class="def">종이 시트와 <a href="agent-record-method.html">개인 AI 에이전트 기록 방법론</a>은 같은 여섯 칸, 같은 숫자 기준을 씁니다. 그래서 두 기록을 섞어 써도, 공동 프로토콜로 모일 때 한 표에 놓입니다.</p>
+<div class="tw"><table class="map co"><thead><tr><th>칸</th><th>종이에서는</th><th>에이전트로는</th></tr></thead><tbody>
+<tr><td><span>A</span>출발점</td><td data-l="종이">처음 한 번 표를 채움</td><td data-l="에이전트">첫 대화에서 에이전트가 묻고 채움</td></tr>
+<tr class="bb"><td><span>B</span>약·보충제</td><td data-l="종이">라벨을 보고 옮겨 적음</td><td data-l="에이전트">라벨 사진을 보내면 이름을 읽고 날짜를 물음</td></tr>
+<tr><td><span>C</span>매주 체크인</td><td data-l="종이">정한 요일에 한 줄</td><td data-l="에이전트">정한 요일에 에이전트가 먼저 물음</td></tr>
+<tr><td><span>D</span>검사·영상</td><td data-l="종이">숫자·단위를 옮기고 원본은 파일철에</td><td data-l="에이전트">결과지에서 숫자를 뽑고, 회원이 원본과 대조</td></tr>
+<tr class="h"><td><span>E</span>불편한 점</td><td data-l="종이">생긴 날 적음</td><td data-l="에이전트">말하면 E칸으로 옮기고 정도를 물음</td></tr>
+<tr><td><span>F</span>큰 일</td><td data-l="종이">날짜와 함께 적음</td><td data-l="에이전트">날짜와 함께 남김</td></tr>
+</tbody></table></div>
+<div class="panel"><p><b>종이 기록을 에이전트로 옮기고 싶을 때.</b> 채운 시트를 사진으로 찍어 에이전트에게 보내면, 같은 칸으로 옮겨 적을 수 있습니다. 손글씨 숫자는 잘못 읽기 쉬우니 옮긴 뒤 원본과 한 번 대조합니다. 가족이 대신 옮겨 줘도 됩니다.</p></div>
+</div></section>
+
+<footer class="band"><div class="in"><p><b>히포크라테스의 친구들 · 글 꿈많은사람2 · 2026년 12월 30일</b></p>
+<p class="small">함께 보는 글: <a href="agent-record-method.html">「말하면 남는 내 치료 기록」</a>(개인 AI 에이전트 기록 방법론).</p>
+<p class="small">등장인물은 이해를 돕기 위한 가상의 인물이며, 실제 회원 정보는 들어 있지 않습니다. 이 시트는 의학적 조언이나 복용법 안내가 아닙니다. 약의 복용과 용량, 치료 변경은 반드시 주치의와 상의하세요.</p></div></footer>
+
+</body></html>
