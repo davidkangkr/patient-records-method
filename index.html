@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="ko" data-variant="community"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>회원 치료 기록 방법 — 히포크라테스의 친구들</title>
-<meta name="description" content="히포크라테스의 친구들 회원이 치료 기록을 남기는 두 가지 길: 개인 AI 에이전트 기록 방법론과 종이 기록 시트. 같은 여섯 칸.">
+<title>내 몸을 지키는 기록 — 히포크라테스의 친구들</title>
+<meta name="claude:search" content="환자 커뮤니티 회원에게 왜 자기 몸의 기록을 남겨야 하는지 설명하는 첫 화면입니다. 진료실 장면, 잰 것·느낀 것·한 것 세 가지 기록, 휴대폰과 스마트워치 같은 기기가 적는 것과 못 적는 것, 에이전트와 종이 두 가지 기록 방법으로 가는 링크를 담았습니다. 크림과 갈색 톤의 브리핑 문서입니다.">
+<meta name="description" content="기록은 날짜가 붙은 사실입니다. 왜 기록해야 하는지, 잰 것·느낀 것·한 것, 휴대폰과 스마트워치 같은 기기가 적어 주는 것과 못 적는 것, 그리고 에이전트와 종이 두 가지 기록 방법.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -206,23 +207,115 @@ body{font-size:17px}.small,.mini{font-size:15px}
 .chat .a{background:#f6ecdf;color:#2b1c13}.chat .who{font-size:13.5px;color:#51493f}
 .chat .rows{font-size:16px}.chat .rows dt{color:#51493f}
 .chat figcaption{font-size:14.5px;color:#51493f}
+
+.ins.three{grid-template-columns:repeat(3,minmax(0,1fr))}.ins.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px}
+.ins.three div:nth-child(1){border-color:var(--p)}.ins.three div:nth-child(2){border-color:var(--b)}.ins.three div:nth-child(3){border-color:var(--hot)}
+.ins.two div{border-color:var(--p)}.ins p{color:#51493f;font-size:16px}
+.six li span{font-size:13.5px;color:#51493f}
+.dev td:first-child{font-weight:800;color:#2b1c13;white-space:nowrap}.dev td:nth-child(3){font-weight:400;color:#51493f}.dev td:nth-child(2){font-weight:700}
+.vs.dev thead th:nth-child(3){color:#2b1c13}
+@media(max-width:760px){.ins.three,.ins.two{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
-<header class="band"><div class="in">
-<h1>회원 치료 기록 방법</h1>
-<p class="lead" style="font-size:clamp(19px,2.4vw,24px);font-weight:700;color:#fff;max-width:36em">환자 주도형 임상시험의 첫 고리는 기록입니다. 같은 여섯 칸으로, 말로 남기든 손으로 적든 기록은 한자리에 모입니다.</p>
-<div class="meta"><span>히포크라테스의 친구들</span><span>글 꿈많은사람2</span><span>2026년 12월 30일</span></div>
-</div></header>
-<section class="band"><div class="in">
+<header class="band"><div class="in"><div class="hero"><div>
+<h1>내 몸을 지키는 기록</h1>
+<p class="lead">기억은 흐려지고, 진료는 짧습니다. 내 몸에 일어난 일을 날짜와 함께 적어 두면, 나와 주치의가 같은 그림을 보며 이야기할 수 있습니다.</p>
+<div class="meta"><span>히포크라테스의 친구들</span><span>글 꿈많은사람2</span><span>2026년 12월 30일</span></div></div>
+<svg viewBox="0 0 560 400" role="img" aria-label="달력 위에 날짜마다 점이 찍히고, 잰 것, 느낀 것, 한 것 세 줄이 한 사람의 몸 이야기로 이어지는 그림">
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="40" y="40" width="480" height="300" rx="20" style="stroke:#fff;stroke-width:3;fill:color-mix(in srgb,#fff 10%,transparent)"/>
+<path d="M40 92 H520" style="stroke:#fff;stroke-width:2.4"/>
+<g style="stroke:var(--onband);stroke-width:1.6;stroke-dasharray:3 7"><path d="M150 100 V330 M260 100 V330 M370 100 V330"/></g>
+<path d="M70 150 L150 140 L260 160 L370 175 L490 168" style="stroke:#fff;stroke-width:3.4"/>
+<path d="M70 225 L150 215 L260 245 L370 230 L490 205" style="stroke:#ffd6a5;stroke-width:3.4"/>
+</g>
+<g style="fill:#fff"><circle cx="70" cy="150" r="6"/><circle cx="150" cy="140" r="6"/><circle cx="260" cy="160" r="6"/><circle cx="370" cy="175" r="6"/><circle cx="490" cy="168" r="6"/></g>
+<g style="fill:#ffd6a5"><circle cx="70" cy="225" r="6"/><circle cx="150" cy="215" r="6"/><circle cx="260" cy="245" r="6"/><circle cx="370" cy="230" r="6"/><circle cx="490" cy="205" r="6"/></g>
+<g><rect x="232" y="282" width="56" height="30" rx="8" style="fill:#fff7ee"/><text x="260" y="302" text-anchor="middle" font-size="14" font-weight="800" style="fill:#7a3b21">약 시작</text></g>
+<text x="64" y="74" font-size="17" font-weight="800" class="bt">12월</text>
+<text x="500" y="135" text-anchor="end" font-size="14" font-weight="700" class="bt">잰 것 · 체중</text>
+<text x="500" y="196" text-anchor="end" font-size="14" font-weight="700" style="fill:#ffd6a5">느낀 것 · 통증</text>
+<text x="280" y="384" text-anchor="middle" font-size="15" class="bm">날짜가 붙으면 흐름이 보입니다</text>
+</svg></div></div></header>
+
+<nav><div class="in"><div class="toc">
+<div><ul><li><a href="#c1"><span class="sn">1</span>진료실의 한 장면</a></li><li><a href="#c2"><span class="sn">2</span>기록이란</a></li></ul></div>
+<div><ul><li><a href="#c3"><span class="sn">3</span>내 몸을 지키는 네 가지 이유</a></li><li><a href="#c4"><span class="sn">4</span>이미 가진 기기</a></li></ul></div>
+<div><ul><li><a href="#c5"><span class="sn">5</span>나에게 맞는 길 고르기</a></li></ul></div>
+</div></div></nav>
+
+<section class="band" id="c1"><div class="in">
+<p class="term"><span class="sn">1</span><b>한 장면</b></p>
+<h2>"그 증상, 언제부터였어요?"</h2>
+<p class="def">석 달 만의 진료. 주치의가 묻는 첫 질문에 많은 환자와 보호자가 말문이 막힙니다.</p>
+<figure class="chat" aria-label="진료실에서 주치의와 환자가 나누는 가상의 대화">
+<div class="m a"><span class="who">주치의</span>속쓰림은 언제부터였어요? 새 약을 시작하기 전이었나요, 후였나요?</div>
+<div class="m u"><span class="who">환자</span>음... 한 달 전쯤이었나? 아니, 두 달 전이었던 것 같기도 하고요.</div>
+<div class="m a"><span class="who">주치의</span>체중은 좀 빠지셨어요? 밤에 잠은 어떠세요?</div>
+<div class="m u"><span class="who">환자</span>조금 빠진 것 같은데, 정확히는 잘 모르겠어요.</div>
+<figcaption>이해를 돕기 위한 가상의 대화입니다.</figcaption>
+</figure>
+<p>짧은 진료 시간이 기억을 더듬다 끝납니다. 같은 자리에서 기록이 있었다면 이렇게 답할 수 있습니다.</p>
+<div class="panel"><p><b>"11월 3일부터예요. 약을 시작하고 9일 뒤였고, 그 뒤로 체중이 2kg 줄었어요. 잠은 2주 전부터 밤에 두 번씩 깨요."</b></p><p class="small">숫자는 이해를 돕기 위한 예시입니다.</p></div>
+<p>주치의는 그 한마디로 석 달 동안의 내 몸을 봅니다. 기록은 진료를 대신하지 않지만, 진료가 제대로 이루어지게 돕습니다.</p>
+</div></section>
+
+<section class="band" id="c2"><div class="in">
+<p class="term"><span class="sn">2</span><b>기록이란</b></p>
+<h2>기록은 날짜가 붙은 사실입니다</h2>
+<p class="def">기록은 <b>언제, 무엇이, 얼마나</b>를 남이 읽을 수 있게 적어 둔 것입니다. 마음을 적는 일기와 달리, 나중에 나와 주치의가 읽고 판단할 수 있어야 합니다.</p>
+<p>"요즘 좀 힘들어"는 마음입니다. "12월 24일, 기운 4점, 밥은 반 공기, 밤에 두 번 깸"은 기록입니다. 둘 다 소중하지만, 내 몸을 지키는 데 쓰이는 것은 뒤의 것입니다.</p>
+<h3>기록에는 세 가지가 있습니다</h3>
+<div class="ins three">
+<div><b>잰 것</b><p>숫자로 나오는 것. 혈액검사 수치, 영상 결과, 체중, 혈압, 체온.</p></div>
+<div><b>느낀 것</b><p>내가 말하지 않으면 아무도 모르는 것. 통증, 피로, 식욕, 잠, 기분, 새로 생긴 불편함.</p></div>
+<div><b>한 것</b><p>내가 한 일. 먹은 약과 보충제, 시작한 날과 멈춘 날, 바꾼 것, 받은 치료.</p></div>
+</div>
+<p>세 가지가 <b>같은 날짜 위에</b> 놓여야 의미가 생깁니다. 약을 시작한 날(한 것) 뒤에 속쓰림이 생겼고(느낀 것) 체중이 줄었다면(잰 것), 그 세 줄이 함께 보여야 주치의가 연결을 살필 수 있습니다.</p>
+</div></section>
+
+<section class="band" id="c3"><div class="in">
+<p class="term"><span class="sn">3</span><b>이유</b></p>
+<h2>내 몸을 지키는 네 가지 이유</h2>
+<ol class="rules">
+<li><b>기억은 흐려집니다.</b><p>석 달이 지나면 약을 언제 시작했는지, 그 증상이 약 전부터였는지 헷갈립니다. 아플 때, 지칠 때는 더 그렇습니다. 적어 둔 것은 흐려지지 않습니다.</p></li>
+<li><b>진료는 짧습니다.</b><p>주치의는 짧은 진료 시간 동안 그날의 나를 봅니다. 진료와 진료 사이의 몇 주, 몇 달은 기록이 있어야 보입니다. 기록이 있으면 묻고 싶은 것도 잊지 않습니다.</p></li>
+<li><b>무엇이 도움이 됐는지 가릴 수 있습니다.</b><p>무언가를 시작하거나 멈춘 날과 몸의 변화가 같은 줄에 있어야, 좋아진 것이 그 때문인지, 나빠진 것이 그 때문인지 주치의와 함께 따져 볼 수 있습니다.</p></li>
+<li><b>위험 신호를 일찍 봅니다.</b><p>원하지 않는 체중 감소, 조금씩 나빠지는 검사 수치, 새로 생긴 증상은 하루만 보면 모르고 몇 주를 이어 보면 보입니다. 일찍 보면 일찍 대처할 수 있습니다.</p></li></ol>
+</div></section>
+
+<section class="band" id="c4"><div class="in">
+<p class="term"><span class="sn">4</span><b>기기</b></p>
+<h2>이미 가진 기기가 저절로 적어 주는 것</h2>
+<p class="def">휴대폰과 스마트워치는 지금도 매일 기록을 쌓고 있습니다. 대부분 <b>잰 것</b>입니다.</p>
+<div class="tw"><table class="vs co dev"><thead><tr><th>기기</th><th>저절로 적는 것</th><th>쓸 때 알아 둘 것</th></tr></thead><tbody>
+<tr><td>휴대폰</td><td data-l="적는 것">걸음 수, 검사지·약 봉투 사진, 음성 메모, 날짜가 찍힌 메모</td><td data-l="알아 둘 것">사진과 메모는 날짜가 자동으로 붙습니다. 건강 앱에 다른 기기의 숫자도 모입니다.</td></tr>
+<tr><td>스마트워치</td><td data-l="적는 것">심박수, 수면 시간, 걸음 수, 일부는 산소포화도와 심전도</td><td data-l="알아 둘 것">병원 장비만큼 정확하지 않습니다. 하루 값보다 몇 주의 흐름을 봅니다.</td></tr>
+<tr><td>체중계</td><td data-l="적는 것">체중, 일부는 체성분</td><td data-l="알아 둘 것">같은 시간, 같은 조건에서 잽니다. 원하지 않게 체중이 줄면 주치의에게 알릴 신호입니다.</td></tr>
+<tr><td>혈압계</td><td data-l="적는 것">혈압, 맥박</td><td data-l="알아 둘 것">앉아서 잠시 쉰 뒤 잽니다. 잰 날짜와 시간을 함께 남깁니다.</td></tr>
+<tr><td>체온계</td><td data-l="적는 것">체온</td><td data-l="알아 둘 것">치료 중 열이 나면 기록보다 병원이 정해 준 연락 기준을 먼저 따릅니다.</td></tr>
+<tr><td>산소포화도 측정기</td><td data-l="적는 것">산소포화도, 맥박</td><td data-l="알아 둘 것">숨이 찰 때 숫자로 확인하는 데 씁니다. 숫자가 괜찮아도 숨이 많이 차면 병원에 연락합니다.</td></tr>
+<tr><td>연속혈당측정기</td><td data-l="적는 것">하루 내내 혈당 흐름</td><td data-l="알아 둘 것">당뇨가 있거나 혈당에 영향을 주는 약을 쓸 때 주치의와 상의해 씁니다.</td></tr>
+</tbody></table></div>
+<div class="ins two">
+<div><b>기기가 못 적는 것</b><p>기기는 <b>느낀 것</b>과 <b>한 것</b>을 모릅니다. 통증이 몇 점인지, 밥을 얼마나 먹었는지, 무슨 약을 언제 시작했는지는 내가 말하거나 적어야 남습니다.</p></div>
+<div><b>숫자는 흐름으로</b><p>기기의 숫자 하나로 놀라거나 안심하지 않습니다. 같은 기기로 꾸준히 잰 흐름을 보고, 걱정되는 숫자는 병원에서 다시 확인합니다.</p></div>
+</div>
+<p>그래서 기록의 빈칸은 늘 같습니다. 기기가 쌓아 주는 <b>잰 것</b> 옆에, 내가 <b>느낀 것</b>과 <b>한 것</b>을 같은 날짜로 채워 넣는 일입니다.</p>
+</div></section>
+
+<section class="band" id="c5"><div class="in">
+<p class="term"><span class="sn">5</span><b>시작하기</b></p>
 <h2>나에게 맞는 길을 고르세요</h2>
+<p class="def">빈칸을 채우는 길은 두 가지입니다. 어느 쪽이든 칸은 같고, 기록은 내 것입니다.</p>
 <div class="pick2">
-<a href="agent-record-method.html"><span class="w">개인 AI 에이전트로</span><b>말하면 남는 내 치료 기록</b><p>말하고 사진을 찍으면 에이전트가 여섯 칸으로 정리하고, 회원은 맞는지 확인합니다. 복사해서 쓰는 기록 지시문이 들어 있습니다.</p><p class="go">방법론 보기</p></a>
-<a href="paper-record-sheet.html"><span class="w">종이에 손으로</span><b>내 기록 한 장</b><p>인쇄해서 파일철에 끼워 쓰는 기록 시트와 쓰는 법입니다. 볼펜 하나로 오늘 시작할 수 있습니다.</p><p class="go">시트 보기</p></a>
+<a href="agent-record-method.html"><span class="w">개인 AI 에이전트에게 말로</span><b>말하면 남는 내 치료 기록</b><p>말하고 사진을 찍으면 에이전트가 날짜와 칸을 맞춰 정리하고, 나는 맞는지만 확인합니다. 정한 요일에 에이전트가 먼저 물어 줍니다.</p><p class="go">에이전트로 기록하는 법 보기</p></a>
+<a href="paper-record-sheet.html"><span class="w">종이에 손으로</span><b>내 기록 한 장</b><p>인쇄해서 파일철에 끼워 쓰는 기록 시트와 쓰는 법입니다. 볼펜 하나로 오늘 시작할 수 있습니다.</p><p class="go">종이 시트 보기</p></a>
 </div>
 <h3>두 길 모두 같은 여섯 칸</h3>
-<ul class="six"><li><b>A</b>출발점</li><li><b>B</b>약 · 보충제</li><li><b>C</b>매주 체크인</li><li><b>D</b>검사 · 영상</li><li><b>E</b>불편한 점</li><li><b>F</b>큰 일</li></ul>
-<p>칸 이름과 숫자 기준이 같아서, 종이와 에이전트 기록을 섞어 써도 이어집니다. 원본은 언제나 회원 것이고, 나눌 때는 회원이 고른 것만 이름 대신 번호를 쓴 사본으로 나눕니다.</p>
-<div class="panel warn"><b>기록보다 먼저 병원.</b><p>숨이 차거나, 피를 토하거나, 열이 높거나, 통증이 심하거나, 정신이 흐려지면 바로 병원이나 119에 연락합니다.</p></div>
+<ul class="six"><li><b>A</b>출발점<br><span>처음 한 번</span></li><li><b>B</b>약 · 보충제<br><span>한 것</span></li><li><b>C</b>매주 체크인<br><span>느낀 것</span></li><li><b>D</b>검사 · 영상<br><span>잰 것</span></li><li><b>E</b>불편한 점<br><span>느낀 것</span></li><li><b>F</b>큰 일<br><span>한 것</span></li></ul>
+<div class="panel warn"><b>기록보다 먼저 병원.</b><p>숨이 차거나, 피를 토하거나, 열이 높거나, 통증이 심하거나, 정신이 흐려지면 기록은 나중에 하고 바로 병원이나 119에 연락합니다.</p></div>
 </div></section>
+
 <footer class="band"><div class="in"><p><b>히포크라테스의 친구들 · 글 꿈많은사람2 · 2026년 12월 30일</b></p>
-<p class="small">이 저장소에는 기록하는 방법과 빈 양식만 있으며, 실제 회원 기록은 들어 있지 않습니다. 이 글은 의학적 조언이나 복용법 안내가 아닙니다. 약의 복용과 용량, 치료 변경은 반드시 주치의와 상의하세요.</p></div></footer>
+<p class="small">이 저장소에는 기록하는 방법과 빈 양식만 있으며, 누구의 실제 기록도 들어 있지 않습니다. 이 글은 의학적 조언이 아닙니다. 기기의 숫자와 몸의 변화는 주치의와 함께 판단하세요.</p></div></footer>
 </body></html>
