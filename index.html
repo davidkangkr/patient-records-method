@@ -242,6 +242,15 @@ svg.ill.ic{width:110px}
 .srcs{font-size:14.5px;margin:8px 0 0}
 @media(max-width:760px){.study .dl{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.bars.sb .r{grid-template-columns:minmax(0,1fr) auto}}
+
+.tool{border-top:2px solid #2b1c13;padding-top:16px;margin-top:30px;max-width:980px}
+.tool h3{margin:0 0 6px;font-size:21px}.tool h3 span{display:block;font-size:14.5px;font-weight:500;color:#51493f;margin-top:2px}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 10px;margin:12px 0 4px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;flex:0 0 auto;width:min(46vw,210px);scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid #c3b8ac;background:#fff;box-shadow:0 6px 18px rgb(43 28 19/.12)}
+.shots figcaption{font-size:14px;color:#51493f;text-align:center;margin-top:6px}
+.credit{font-size:14px;color:#51493f;margin:4px 0 0}
+.note2{font-weight:700;color:#a34a17;margin:6px 0 0}
 </style></head><body>
 <header class="band"><div class="in"><div class="hero"><div>
 <h1>내 몸을 지키는 기록</h1>
@@ -267,7 +276,7 @@ svg.ill.ic{width:110px}
 <nav><div class="in"><div class="toc">
 <div><ul><li><a href="#c1"><span class="sn">1</span>진료실의 한 장면</a></li><li><a href="#c2"><span class="sn">2</span>기록이란</a></li></ul></div>
 <div><ul><li><a href="#c3"><span class="sn">3</span>내 몸을 지키는 네 가지 이유</a></li><li><a href="#c3b"><span class="sn">4</span>증상을 스스로 적은 연구들</a></li><li><a href="#c4"><span class="sn">5</span>이미 가진 기기</a></li></ul></div>
-<div><ul><li><a href="#c4b"><span class="sn">6</span>알아 두면 좋은 네 가지 말</a></li><li><a href="#c5"><span class="sn">7</span>나에게 맞는 길 고르기</a></li></ul></div>
+<div><ul><li><a href="#c4t"><span class="sn">6</span>써 볼 만한 도구 세 가지</a></li><li><a href="#c4b"><span class="sn">7</span>알아 두면 좋은 네 가지 말</a></li><li><a href="#c5"><span class="sn">8</span>나에게 맞는 길 고르기</a></li></ul></div>
 </div></div></nav>
 
 <section class="band" id="c1"><div class="in">
@@ -374,8 +383,59 @@ svg.ill.ic{width:110px}
 <p>그래서 기록의 빈칸은 늘 같습니다. 기기가 쌓아 주는 <b>잰 것</b> 옆에, 내가 <b>느낀 것</b>과 <b>한 것</b>을 같은 날짜로 채워 넣는 일입니다.</p>
 </div></section>
 
+<section class="band" id="c4t"><div class="in">
+<p class="term"><span class="sn">6</span><b>도구</b></p>
+<h2>써 볼 만한 도구 세 가지</h2>
+<p class="def">기록을 도와주는 앱은 많습니다. 여기서는 잰 것, 한 것, 느낀 것을 하나씩 맡는 앱 세 가지를 항암치료 중인 한 회원의 한 달로 따라가 봅니다.</p>
+<p class="small">회원의 한 달 이야기는 이해를 돕기 위한 가상의 예시입니다. 앱 기능은 각 앱의 구글 플레이 소개에 적힌 것만 옮겼습니다.</p>
+
+<article class="tool">
+<h3>1. 나의건강기록 <span>병원과 약국 기록을 한곳에 · 한 것, 잰 것</span></h3>
+<p>다른 병원 응급실에서 "지금 무슨 약 드세요?"라는 질문을 받았을 때, 약봉지를 찾는 대신 앱의 투약정보 화면을 그대로 보여 줄 수 있습니다.</p>
+<ul class="res">
+<li>병원·약국에서 조제받은 최근 1년 투약 이력과 진료 이력</li>
+<li>국민건강보험공단 건강검진과 암검진 결과(최근 10년)</li>
+<li>예방접종 이력, 기록을 파일로 내려받아 공유</li>
+<li>참여 의료기관의 진료기록(진단, 처방, 검사 등 12가지 항목) 조회</li>
+<li>걸음 수, 체중, 혈압, 혈당 같은 생활건강정보</li></ul>
+<div class="shots"><figure><img src="images/phr-home.webp" alt="나의건강기록 첫 화면. 최근 방문한 의료기관과 투약이력, 검진이력, 진료이력 메뉴" loading="lazy" width="384" height="834"><figcaption>첫 화면</figcaption></figure><figure><img src="images/phr-medication.webp" alt="나의건강기록 투약정보 화면. 약국별로 조제받은 약 이름과 투약 일수" loading="lazy" width="384" height="834"><figcaption>투약정보</figcaption></figure><figure><img src="images/phr-checkup.webp" alt="나의건강기록 건강검진 화면. 검진 기관과 날짜, 종합소견" loading="lazy" width="384" height="834"><figcaption>건강검진</figcaption></figure></div>
+<p class="credit">화면 출처: 나의건강기록 · 보건복지부(PHR) · <a href="https://play.google.com/store/apps/details?id=or.kr.khis.phr">구글 플레이</a> 스크린샷</p>
+</article>
+
+<article class="tool">
+<h3>2. 삼성 헬스 <span>몸이 저절로 남기는 숫자 · 잰 것</span></h3>
+<p>항암 3주 차, 한 달 사이 체중이 3kg 줄어든 것이 그래프로 보이고, 같은 주에 걸음 수가 평소 6천 보에서 2천 보로 줄었습니다. 진료실에서 "요즘 기운이 없어요" 대신 "2주 동안 체중 3kg, 걸음은 3분의 1로 줄었어요"라고 말할 수 있습니다.</p>
+<ul class="res">
+<li>걸음 수와 활동 시간을 자동으로 기록</li>
+<li>운동, 식사 기록</li>
+<li>갤럭시 워치와 함께 쓰면 심박, 스트레스, 산소포화도, 수면</li>
+<li>앱 소개에 "질병의 진단이나 치료용이 아니라 피트니스와 건강 관리용"이라고 적혀 있습니다.</li></ul>
+<div class="shots"><figure><img src="images/shealth-activity.webp" alt="삼성 헬스 활동 화면. 하루 걸음 수, 활동 시간, 이번 주 운동" loading="lazy" width="384" height="834"><figcaption>활동</figcaption></figure><figure><img src="images/shealth-sleep.webp" alt="삼성 헬스 수면 화면. 수면 점수와 밤사이 수면 흐름" loading="lazy" width="384" height="834"><figcaption>수면</figcaption></figure></div>
+<p class="credit">화면 출처: Samsung Health · Samsung Electronics Co., Ltd. · <a href="https://play.google.com/store/apps/details?id=com.sec.android.app.shealth">구글 플레이</a> 스크린샷 (영어 화면)</p>
+<p class="small">아이폰을 쓰는 회원은 기본으로 들어 있는 '건강' 앱이 같은 자리에 있습니다.</p>
+</article>
+
+<article class="tool">
+<h3>3. OWise <span>내가 느낀 것을 매일 · 느낀 것</span></h3>
+<p>매일 저녁 손발 저림, 피로, 메스꺼움을 눈금으로 찍어 두면, 2차 항암 뒤 손발 저림이 3에서 6으로 오른 것이 선으로 보입니다. 다음 진료 전에 주치의에게 물어볼 질문을 앱에 미리 적어 갈 수 있습니다.</p>
+<ul class="res">
+<li>치료에 따른 30가지가 넘는 부작용과 증상을 기록하고, 시간에 따른 흐름을 그래프로 보기</li>
+<li>진단에 맞춰 의사에게 물어볼 질문 목록 만들기</li>
+<li>치료 계획과 진료 일정을 한눈에</li>
+<li>기록한 증상을 의료진이나 가족과 공유</li></ul>
+<p class="note2">유방암 환자를 위해 만든 앱이고, 화면은 영어입니다.</p>
+<div class="shots"><figure><img src="images/owise-trends.webp" alt="OWise 증상 기록 화면. 날짜와 시간, 피로와 통증과 두통을 눈금으로 입력" loading="lazy" width="384" height="834"><figcaption>증상 기록</figcaption></figure><figure><img src="images/owise-questions.webp" alt="OWise 질문 목록 화면. 진료 때 의사에게 물어볼 질문들" loading="lazy" width="384" height="834"><figcaption>질문 목록</figcaption></figure></div>
+<p class="credit">화면 출처: OWise Breast Cancer Support · Px HealthCare Group Ltd. · <a href="https://play.google.com/store/apps/details?id=nl.onesixty.owise">구글 플레이</a> 스크린샷</p>
+</article>
+
+<div class="panel"><p><b>셋을 합치면 이런 한 줄이 됩니다.</b></p>
+<p>"2차 항암 뒤부터 손발 저림이 6까지 올랐고(느낀 것), 그 주부터 걸음 수가 줄었고(잰 것), 그 사이 진통제를 새로 처방받았다(한 것)."</p></div>
+<p>하나로 모든 것을 해 주는 완벽한 앱은 없습니다. 병원 기록, 기기의 숫자, 내가 느낀 것은 서로 다른 앱에 흩어져 있습니다. 이 조각들을 날짜 하나로 묶어 한 줄로 만드는 것이 이 사이트가 소개하는 기록 방법입니다.</p>
+<p class="small">앱 화면은 각 앱의 구글 플레이 소개 페이지에 실린 스크린샷이며, 저작권은 각 개발사에 있습니다. 앱 소개를 위해 실었고, 특정 앱을 권하는 것은 아닙니다.</p>
+</div></section>
+
 <section class="band" id="c4b"><div class="in">
-<p class="term"><span class="sn">6</span><b>용어</b></p>
+<p class="term"><span class="sn">7</span><b>용어</b></p>
 <h2>알아 두면 좋은 네 가지 말</h2>
 <p class="def">병원과 연구에서는 환자가 남기는 기록을 부르는 이름이 따로 있습니다. 지금은 뜻만 알아 두세요.</p>
 <figure class="ill-fig wide"><svg class="ill" viewBox="0 0 680 300" role="img" aria-label="실사용 데이터 RWD 안에 환자 생성 건강 데이터 PGHD가 있고, 그 안에 환자 보고 결과 PRO가 있다. 옆에서 한 사람이 개인 건강 기록 PHR 폴더를 들고 있다"><g stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="470" height="280" rx="22" style="fill:var(--panel);stroke:var(--mute);stroke-width:2.4"/><text x="30" y="42" text-anchor="start" font-size="17" font-weight="800" class="t">RWD 실사용 데이터</text><text x="30" y="64" text-anchor="start" font-size="13.5" font-weight="500" class="tm">병원 진료기록 · 보험 청구 · 일상의 건강 데이터</text><ellipse cx="270" cy="178" rx="190" ry="96" style="fill:color-mix(in srgb,var(--p) 16%,var(--bg));stroke:var(--p);stroke-width:2.8"/><text x="200" y="126" text-anchor="middle" font-size="16" font-weight="800" class="t">PGHD 환자가 만든 데이터</text><text x="200" y="148" text-anchor="middle" font-size="13.5" font-weight="600" class="tm">잰 것 · 느낀 것 · 한 것</text><ellipse cx="320" cy="210" rx="98" ry="48" style="fill:var(--bg);stroke:var(--b);stroke-width:2.8"/><text x="320" y="206" text-anchor="middle" font-size="15" font-weight="800" class="t">PRO 환자가 말한 것</text><text x="320" y="228" text-anchor="middle" font-size="13.5" font-weight="600" class="tm">느낀 것</text><path d="M560 120 h40 l10 12 h50 v80 h-100 z" style="fill:var(--bg);stroke:var(--hot);stroke-width:2.8"/><text x="610" y="172" text-anchor="middle" font-size="17" font-weight="800" class="t">PHR</text><text x="610" y="194" text-anchor="middle" font-size="13.5" font-weight="600" class="tm">내 기록장</text><g transform="translate(540 280) scale(0.9)"><path d="M0 -73 L0 -35" class="st"/><path d="M0 -35 L-14 0" class="st"/><path d="M0 -35 L14 0" class="st"/><path d="M0 -62 L-16 -40" class="st"/><path d="M0 -62 L22 -64" class="st"/><circle cx="0" cy="-85" r="12" class="hd"/></g><text x="610" y="250" text-anchor="middle" font-size="13.5" font-weight="700" class="tm">내가 갖고 관리</text></g></svg></figure>
@@ -389,7 +449,7 @@ svg.ill.ic{width:110px}
 </div></section>
 
 <section class="band" id="c5"><div class="in">
-<p class="term"><span class="sn">7</span><b>시작하기</b></p>
+<p class="term"><span class="sn">8</span><b>시작하기</b></p>
 <h2>나에게 맞는 길을 고르세요</h2>
 <p class="def">빈칸을 채우는 길은 두 가지입니다. 어느 쪽이든 칸은 같고, 기록은 내 것입니다.</p>
 <div class="pick2">
